@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<input id="date" type="date">
+<button id="submit" type="submit">submit</button>
+    
+    <script>
+        document.getElementById('submit').addEventListener('click', ()=>{
+            const dateValue = document.getElementById('date').value
+            const dateObj = new Date(dateValue);
+            console.log(dateValue, "is the date value");
+            console.log(dateObj, "is the date object");
+            console.log(typeof(dateValue), "is the type of datevalue")
+            console.log(typeof(dateObj), "is the date object type");
+        })
+    </script>
+</body>
+</html>
